@@ -1,6 +1,7 @@
-Welcome to the redis_springmvc_mybaitis wiki!
-相应修改mysql及redis数据库连接配置
-数据库脚本
+Welcome to the redis_springmvc_mybaitis wiki!<br/>
+<br/>
+相应修改mysql及redis数据库连接配置<br/>
+数据库脚本<br/>
 Date: 2017-07-02 19:20:45
 */
 
